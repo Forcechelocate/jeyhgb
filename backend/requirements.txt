@@ -1,0 +1,27 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# The three the agent's behaviour actually depends on are pinned exactly: an upgrade to
+# any of them can move the confirmation gate, the provider workarounds, or the indicator
+# surface, none of which should change without re-running the suites.
+agno==2.8.7
+litellm==1.96.2
+openalgo==2.0.3
+
+# Everything else tracks the current release.
+fastapi>=0.141.1
+uvicorn[standard]>=0.52.2
+httpx>=0.28.1
+pandas>=3.0.5
+numpy>=2.5.2
+sqlalchemy>=2.0.52
+python-dotenv>=1.2.2
+pydantic>=2.13.4
+
+# Transitive dependencies with published advisories, floored to the fixed releases.
+# pip resolves these anyway; pinning the floor means a fresh install cannot land on a
+# vulnerable one. Re-check with:  python -m pip_audit -r backend/requirements.txt
+requests>=2.33.0
+urllib3>=2.7.0
+idna>=3.15
+click>=8.3.3
+filelock>=3.20.3
+pygments>=2.20.0
